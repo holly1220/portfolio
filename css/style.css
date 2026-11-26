@@ -307,3 +307,21 @@ html{ scroll-padding-top: 72px; }
   .approach .col:first-child,
   .approach .col:last-child{ text-align: left; }
 }
+
+
+/* ===== works10(笛吹ポスター)位置調整 ===== */
+/* PROJECT OVERVIEW:ポスターの上端に揃えて左寄せ、ポスターは右カラムの右端へ */
+.competition-top{align-items:start}
+.competition-top > div{text-align:left}
+.competition-top > img{justify-self:end;width:100%;max-width:480px}
+
+/* 一番下のポスターを中央に */
+.detail .container > div > img[src*="fuefuki"]{margin-left:auto;margin-right:auto}
+
+
+/* works10:左の本文だけ大きく(笛吹ページだけ) */
+.competition-top:has(img[src*="fuefuki"]) > div p{font-size:22px;line-height:1.9}
+
+@media (max-width:720px){
+  .competition-top:has(img[src*="fuefuki"]) > div p{font-size:18px}
+}
