@@ -328,3 +328,7 @@ html{ scroll-padding-top: 72px; }
 /* アクセントカラーを --accent に統一 */
 .num { color: var(--accent); }
 .lead small a { color: var(--accent); }
+
+/* ===== works1 GRAPHIC一覧 ===== */
+.graphic-item{display:block;margin-bottom:96px}
+.caption-left{text-align:left;max-width:720px;margin:8px auto 0}
