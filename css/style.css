@@ -142,7 +142,6 @@ position: relative;left: 50%;transform: translateX(-50%);}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-/* index.html 縺ｮ繝翫ン(ul.gnav-list)繧呈ｨｪ荳ｦ縺ｳ縺ｫ */
 .gnav-list{display:flex;list-style:none;margin:0;padding:0}
 
 
@@ -325,3 +324,7 @@ html{ scroll-padding-top: 72px; }
 @media (max-width:720px){
   .competition-top:has(img[src*="fuefuki"]) > div p{font-size:18px}
 }
+
+/* アクセントカラーを --accent に統一 */
+.num { color: var(--accent); }
+.lead small a { color: var(--accent); }
